@@ -1,18 +1,18 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '1.106.3:0',
+  version: '1.106.5:0',
   releaseNotes: {
     en_US:
-      'Updated Tailscale to 1.106.3. WireGuard handshakes with supported peers now include post-quantum key exchange (ML-KEM-768), throughput improves when talking to several peers at once, and client logs resume uploading after a network outage. Full notes: https://tailscale.com/changelog',
+      'Updated Tailscale to 1.106.5. Fixes a node routing traffic as a connector without enforcing Tailnet Lock signing checks, and moves the image to Alpine 3.24, which patches several CVEs in the base system. Full notes: https://tailscale.com/changelog',
     es_ES:
-      'Actualiza Tailscale a 1.106.3. Los handshakes de WireGuard con pares compatibles ahora incluyen intercambio de claves poscuántico (ML-KEM-768), el rendimiento mejora al comunicarse con varios pares a la vez y los registros del cliente se vuelven a subir tras un corte de red. Notas completas: https://tailscale.com/changelog',
+      'Actualiza Tailscale a 1.106.5. Corrige que un nodo enrutara tráfico como conector sin aplicar las comprobaciones de firma de Tailnet Lock, y pasa la imagen a Alpine 3.24, que corrige varias CVE del sistema base. Notas completas: https://tailscale.com/changelog',
     de_DE:
-      'Aktualisiert Tailscale auf 1.106.3. WireGuard-Handshakes mit unterstützten Peers enthalten jetzt einen Post-Quanten-Schlüsselaustausch (ML-KEM-768), der Durchsatz steigt bei Verbindungen zu mehreren Peers gleichzeitig, und Client-Logs werden nach einem Netzwerkausfall wieder hochgeladen. Vollständige Hinweise: https://tailscale.com/changelog',
+      'Aktualisiert Tailscale auf 1.106.5. Behebt, dass ein Knoten als Connector Verkehr weiterleiten konnte, ohne die Signaturprüfungen von Tailnet Lock durchzusetzen, und stellt das Image auf Alpine 3.24 um, das mehrere CVEs im Basissystem behebt. Vollständige Hinweise: https://tailscale.com/changelog',
     pl_PL:
-      'Aktualizuje Tailscale do 1.106.3. Uzgadnianie WireGuard z obsługiwanymi węzłami obejmuje teraz postkwantową wymianę kluczy (ML-KEM-768), przepustowość rośnie przy komunikacji z wieloma węzłami naraz, a logi klienta znów są wysyłane po awarii sieci. Pełne informacje: https://tailscale.com/changelog',
+      'Aktualizuje Tailscale do 1.106.5. Naprawia przypadek, w którym węzeł mógł kierować ruch jako konektor bez wymuszania kontroli podpisów Tailnet Lock, oraz przenosi obraz na Alpine 3.24, co łata kilka CVE w systemie bazowym. Pełne informacje: https://tailscale.com/changelog',
     fr_FR:
-      'Met à jour Tailscale vers 1.106.3. Les handshakes WireGuard avec les pairs compatibles incluent désormais un échange de clés post-quantique (ML-KEM-768), le débit s’améliore lors des échanges avec plusieurs pairs à la fois et les journaux du client reprennent leur envoi après une coupure réseau. Notes complètes : https://tailscale.com/changelog',
+      'Met à jour Tailscale vers 1.106.5. Corrige un nœud qui pouvait router du trafic en tant que connecteur sans appliquer les vérifications de signature de Tailnet Lock, et passe l’image à Alpine 3.24, qui corrige plusieurs CVE du système de base. Notes complètes : https://tailscale.com/changelog',
   },
   migrations: {
     up: async () => {},
