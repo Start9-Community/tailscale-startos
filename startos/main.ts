@@ -177,7 +177,7 @@ export const main = sdk.setupMain(async ({ effects }) => {
     })
 
     for (const { route, scheme, fwId } of applicable) {
-      // A target's SSL bridge port answers only SNI-less connections, which an IP literal guarantees.
+      // A target's SSL bridge port refuses a server name not enabled on it, such as localhost; an IP literal sends none.
       const target = `${scheme}://127.0.0.1:${route.localPort}`
       const command =
         route.mode === 'funnel'
